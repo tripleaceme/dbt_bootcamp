@@ -1,0 +1,1776 @@
+[0m21:48:35.717754 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102cecd30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c0edc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c0e160>]}
+
+
+============================== 21:48:35.727039 | a9798efb-c4c2-4967-8c3d-9f9bcee56f19 ==============================
+[0m21:48:35.727039 [info ] [MainThread]: Running with dbt=1.8.4
+[0m21:48:35.728621 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/Users/mac/Documents/dbt/dbt_bootcamp/logs', 'profiles_dir': '/Users/mac/.dbt', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt ', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m21:48:38.404521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a9798efb-c4c2-4967-8c3d-9f9bcee56f19', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102f4e6a0>]}
+[0m21:48:38.449183 [debug] [MainThread]: Set downloads directory='/var/folders/nh/kprmp5xn57l72mppyplsnj100000gq/T/dbt-downloads-6q24yi9b'
+[0m21:48:38.450618 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m21:49:36.985914 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m21:49:36.990290 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/metaplane/dbt_expectations.json
+[0m21:50:03.080771 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/metaplane/dbt_expectations.json 200
+[0m21:50:03.102486 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m21:50:05.193671 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m21:50:05.205331 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m21:50:25.072342 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m21:50:25.085501 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m21:50:36.091043 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m21:50:36.104017 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/godatadriven/dbt_date.json
+[0m21:50:40.049099 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/godatadriven/dbt_date.json 200
+[0m21:50:40.086015 [info ] [MainThread]: Updating lock file in file path: /Users/mac/Documents/dbt/dbt_bootcamp/package-lock.yml
+[0m21:50:40.093252 [debug] [MainThread]: Set downloads directory='/var/folders/nh/kprmp5xn57l72mppyplsnj100000gq/T/dbt-downloads-dhwn2atx'
+[0m21:50:40.118374 [info ] [MainThread]: Installing metaplane/dbt_expectations
+[0m21:52:01.193999 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+[0m21:52:01.196859 [debug] [MainThread]: Retrying external call. Attempt: 0 Max attempts: 5
+[0m21:52:12.211832 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='codeload.github.com', port=443): Max retries exceeded with url: /metaplane/dbt-expectations/tar.gz/0.10.9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x105898400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)'))
+[0m21:52:12.212459 [debug] [MainThread]: Retrying external call. Attempt: 1 Max attempts: 5
+[0m21:54:06.063383 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+[0m21:54:06.064309 [debug] [MainThread]: Retrying external call. Attempt: 2 Max attempts: 5
+[0m21:54:26.553568 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='codeload.github.com', port=443): Max retries exceeded with url: /metaplane/dbt-expectations/tar.gz/0.10.9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10591f400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)'))
+[0m21:54:26.554538 [debug] [MainThread]: Retrying external call. Attempt: 3 Max attempts: 5
+[0m21:56:06.174331 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+[0m21:56:06.175498 [debug] [MainThread]: Retrying external call. Attempt: 4 Max attempts: 5
+[0m21:57:53.410912 [error] [MainThread]: Encountered an error:
+External connection exception occurred: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+[0m21:57:53.645533 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 444, in _error_catcher
+    yield
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 567, in read
+    data = self._fp_read(amt) if not fp_closed else b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 533, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 459, in read
+    n = self.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 503, in readinto
+    n = self.fp.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 704, in readinto
+    return self._sock.recv_into(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1241, in recv_into
+    return self.read(nbytes, buffer)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1099, in read
+    return self._sslobj.read(len, buffer)
+socket.timeout: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 816, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 628, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 593, in read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 449, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.")
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 21, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 132, in download_and_untar
+    system.download(download_url, tar_path)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/clients/system.py", line 592, in download
+    response = requests.get(url, timeout=connection_timeout)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 747, in send
+    r.content
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 899, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 822, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connection.py", line 174, in _new_conn
+    conn = connection.create_connection(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/util/connection.py", line 95, in create_connection
+    raise err
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    sock.connect(sa)
+socket.timeout: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 715, in urlopen
+    httplib_response = self._make_request(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 404, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 1058, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connection.py", line 363, in connect
+    self.sock = conn = self._new_conn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connection.py", line 179, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<urllib3.connection.HTTPSConnection object at 0x105898400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/adapters.py", line 486, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 799, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/util/retry.py", line 592, in increment
+    raise MaxRetryError(_pool, url, error or ResponseError(cause))
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='codeload.github.com', port=443): Max retries exceeded with url: /metaplane/dbt-expectations/tar.gz/0.10.9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x105898400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 21, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 132, in download_and_untar
+    system.download(download_url, tar_path)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/clients/system.py", line 592, in download
+    response = requests.get(url, timeout=connection_timeout)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/adapters.py", line 507, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='codeload.github.com', port=443): Max retries exceeded with url: /metaplane/dbt-expectations/tar.gz/0.10.9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x105898400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 444, in _error_catcher
+    yield
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 567, in read
+    data = self._fp_read(amt) if not fp_closed else b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 533, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 459, in read
+    n = self.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 503, in readinto
+    n = self.fp.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 704, in readinto
+    return self._sock.recv_into(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1241, in recv_into
+    return self.read(nbytes, buffer)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1099, in read
+    return self._sslobj.read(len, buffer)
+socket.timeout: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 816, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 628, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 593, in read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 449, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.")
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 21, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 132, in download_and_untar
+    system.download(download_url, tar_path)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/clients/system.py", line 592, in download
+    response = requests.get(url, timeout=connection_timeout)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 747, in send
+    r.content
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 899, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 822, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connection.py", line 174, in _new_conn
+    conn = connection.create_connection(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/util/connection.py", line 95, in create_connection
+    raise err
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    sock.connect(sa)
+socket.timeout: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 715, in urlopen
+    httplib_response = self._make_request(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 404, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 1058, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connection.py", line 363, in connect
+    self.sock = conn = self._new_conn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connection.py", line 179, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<urllib3.connection.HTTPSConnection object at 0x10591f400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/adapters.py", line 486, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/connectionpool.py", line 799, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/util/retry.py", line 592, in increment
+    raise MaxRetryError(_pool, url, error or ResponseError(cause))
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='codeload.github.com', port=443): Max retries exceeded with url: /metaplane/dbt-expectations/tar.gz/0.10.9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10591f400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 21, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 132, in download_and_untar
+    system.download(download_url, tar_path)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/clients/system.py", line 592, in download
+    response = requests.get(url, timeout=connection_timeout)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/adapters.py", line 507, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='codeload.github.com', port=443): Max retries exceeded with url: /metaplane/dbt-expectations/tar.gz/0.10.9 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10591f400>, 'Connection to codeload.github.com timed out. (connect timeout=10.0)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 444, in _error_catcher
+    yield
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 567, in read
+    data = self._fp_read(amt) if not fp_closed else b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 533, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 459, in read
+    n = self.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 503, in readinto
+    n = self.fp.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 704, in readinto
+    return self._sock.recv_into(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1241, in recv_into
+    return self.read(nbytes, buffer)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1099, in read
+    return self._sslobj.read(len, buffer)
+socket.timeout: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 816, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 628, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 593, in read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 449, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.")
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 21, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 132, in download_and_untar
+    system.download(download_url, tar_path)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/clients/system.py", line 592, in download
+    response = requests.get(url, timeout=connection_timeout)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 747, in send
+    r.content
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 899, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 822, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 444, in _error_catcher
+    yield
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 567, in read
+    data = self._fp_read(amt) if not fp_closed else b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 533, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 459, in read
+    n = self.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 503, in readinto
+    n = self.fp.readinto(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 704, in readinto
+    return self._sock.recv_into(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1241, in recv_into
+    return self.read(nbytes, buffer)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/ssl.py", line 1099, in read
+    return self._sslobj.read(len, buffer)
+socket.timeout: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 816, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 628, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 593, in read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/urllib3/response.py", line 449, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.")
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 21, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 132, in download_and_untar
+    system.download(download_url, tar_path)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/clients/system.py", line 592, in download
+    response = requests.get(url, timeout=connection_timeout)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/sessions.py", line 747, in send
+    r.content
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 899, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/requests/models.py", line 822, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/requires.py", line 138, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/requires.py", line 101, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/requires.py", line 201, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/requires.py", line 247, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/main.py", line 447, in deps
+    results = task.run()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/task/deps.py", line 260, in run
+    package.install(self.project, renderer)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/registry.py", line 66, in install
+    self._install(project, renderer)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/deps/base.py", line 121, in _install
+    connection_exception_retry(download_untar_fn, 5)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 34, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 34, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 34, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  [Previous line repeated 2 more times]
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    raise ConnectionError("External connection exception occurred: " + str(exc))
+dbt_common.exceptions.connection.ConnectionError: External connection exception occurred: HTTPSConnectionPool(host='codeload.github.com', port=443): Read timed out.
+
+[0m21:57:53.650169 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_wall_clock_time": 558.4157, "process_user_time": 5.243857, "process_kernel_time": 1.176739, "process_mem_max_rss": "111734784", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m21:57:53.650942 [debug] [MainThread]: Command `cli deps` failed at 21:57:53.650794 after 558.42 seconds
+[0m21:57:53.651432 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102cecd30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105791340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106259610>]}
+[0m21:57:53.651938 [debug] [MainThread]: Flushing usage events
+[0m21:58:12.377352 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.
+[0m23:44:43.550834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104d72cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106c94100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106c94400>]}
+
+
+============================== 23:44:43.558512 | 8be6853c-6e65-48ad-bf0b-75cbdbe78018 ==============================
+[0m23:44:43.558512 [info ] [MainThread]: Running with dbt=1.8.4
+[0m23:44:43.559535 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/mac/.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/Users/mac/Documents/dbt/dbt_bootcamp/logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:44:43.587358 [info ] [MainThread]: dbt version: 1.8.4
+[0m23:44:43.588033 [info ] [MainThread]: python version: 3.9.6
+[0m23:44:43.588601 [info ] [MainThread]: python path: /Users/mac/Documents/dbt/bin/python3
+[0m23:44:43.589064 [info ] [MainThread]: os info: macOS-15.7.1-x86_64-i386-64bit
+[0m23:44:43.599974 [info ] [MainThread]: Using profiles dir at /Users/mac/.dbt
+[0m23:44:43.600975 [info ] [MainThread]: Using profiles.yml file at /Users/mac/.dbt/profiles.yml
+[0m23:44:43.601534 [info ] [MainThread]: Using dbt_project.yml file at /Users/mac/Documents/dbt/dbt_bootcamp/dbt_project.yml
+[0m23:44:43.730571 [info ] [MainThread]: Configuration:
+[0m23:44:43.731338 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m23:44:43.732035 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:44:43.732656 [info ] [MainThread]: Required dependencies:
+[0m23:44:43.733363 [debug] [MainThread]: Executing "git --help"
+[0m23:44:43.745353 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c name=value]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   reset      Reset current HEAD to the specified state\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   branch     List, create, or delete branches\n   checkout   Switch branches or restore working tree files\n   commit     Record changes to the repository\n   diff       Show changes between commits, commit and working tree, etc\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\n""
+[0m23:44:43.748127 [debug] [MainThread]: STDERR: "b''"
+[0m23:44:43.749069 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:44:43.750424 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:44:43.751765 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:44:43.753049 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'ydp_dbt_bootcamp'
+
+
+[0m23:44:43.759125 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.30546522, "process_user_time": 1.681788, "process_kernel_time": 0.344999, "process_mem_max_rss": "85848064", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m23:44:43.760353 [debug] [MainThread]: Command `dbt debug` failed at 23:44:43.760173 after 0.31 seconds
+[0m23:44:43.761029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104d72cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105638700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106697850>]}
+[0m23:44:43.761648 [debug] [MainThread]: Flushing usage events
+[0m12:30:56.336954 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102189cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1040a2100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1040a2400>]}
+
+
+============================== 12:30:56.378440 | a7ca51f1-9842-42ba-990c-ec73ff897e32 ==============================
+[0m12:30:56.378440 [info ] [MainThread]: Running with dbt=1.8.4
+[0m12:30:56.381086 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': '/Users/mac/Documents/dbt/dbt_bootcamp', 'log_path': '/Users/mac/Documents/dbt/dbt_bootcamp/logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m12:30:56.519864 [info ] [MainThread]: dbt version: 1.8.4
+[0m12:30:56.521943 [info ] [MainThread]: python version: 3.9.6
+[0m12:30:56.523988 [info ] [MainThread]: python path: /Users/mac/Documents/dbt/bin/python3
+[0m12:30:56.531152 [info ] [MainThread]: os info: macOS-15.7.1-x86_64-i386-64bit
+[0m12:30:57.937617 [debug] [MainThread]: Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/factory.py", line 68, in load_plugin
+    mod: Any = import_module("." + name, "dbt.adapters")
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1030, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1007, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 986, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/snowflake/__init__.py", line 2, in <module>
+    from dbt.adapters.snowflake.connections import SnowflakeConnectionManager  # noqa
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/snowflake/connections.py", line 14, in <module>
+    import dbt.clients.agate_helper
+ModuleNotFoundError: No module named 'dbt.clients.agate_helper'
+
+[0m12:30:57.938594 [error] [MainThread]: Encountered an error:
+No module named 'dbt.clients.agate_helper'
+[0m12:30:58.068099 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/requires.py", line 138, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/requires.py", line 101, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/cli/main.py", line 406, in debug
+    results = task.run()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/task/debug.py", line 120, in run
+    load_profile_status: SubtaskStatus = self._load_profile()
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/task/debug.py", line 211, in _load_profile
+    profile: Profile = Profile.render(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/config/profile.py", line 403, in render
+    return cls.from_raw_profiles(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/config/profile.py", line 369, in from_raw_profiles
+    return cls.from_raw_profile_info(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/config/profile.py", line 325, in from_raw_profile_info
+    credentials: Credentials = cls._credentials_from_profile(
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/config/profile.py", line 149, in _credentials_from_profile
+    cls = load_plugin(typename)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/factory.py", line 239, in load_plugin
+    return FACTORY.load_plugin(name)
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/factory.py", line 68, in load_plugin
+    mod: Any = import_module("." + name, "dbt.adapters")
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1030, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1007, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 986, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 680, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/snowflake/__init__.py", line 2, in <module>
+    from dbt.adapters.snowflake.connections import SnowflakeConnectionManager  # noqa
+  File "/Users/mac/Documents/dbt/lib/python3.9/site-packages/dbt/adapters/snowflake/connections.py", line 14, in <module>
+    import dbt.clients.agate_helper
+ModuleNotFoundError: No module named 'dbt.clients.agate_helper'
+
+[0m12:30:58.210899 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 2.694706, "process_user_time": 4.812104, "process_kernel_time": 1.273711, "process_mem_max_rss": "94695424", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m12:30:58.213491 [debug] [MainThread]: Command `dbt debug` failed at 12:30:58.213051 after 2.70 seconds
+[0m12:30:58.217332 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102189cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1045c2fa0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10414c970>]}
+[0m12:30:58.218824 [debug] [MainThread]: Flushing usage events
+[0m17:17:25.630826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135054b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1144198d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1144194b0>]}
+
+
+============================== 17:17:25.636203 | 715bb493-1ba6-409a-b0c2-115bb50a2a34 ==============================
+[0m17:17:25.636203 [info ] [MainThread]: Running with dbt=1.10.13
+[0m17:17:25.637058 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'warn_error': 'None', 'partial_parse': 'True', 'debug': 'False', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt ', 'quiet': 'False', 'static_parser': 'True', 'introspect': 'True', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'write_json': 'True', 'version_check': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'use_colors': 'True', 'log_cache_events': 'False', 'log_format': 'default', 'printer_width': '80', 'fail_fast': 'False'}
+[0m17:17:25.825370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '715bb493-1ba6-409a-b0c2-115bb50a2a34', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1143761a0>]}
+[0m17:17:25.851946 [debug] [MainThread]: Set downloads directory='/var/folders/nh/kprmp5xn57l72mppyplsnj100000gq/T/dbt-downloads-61ifp474'
+[0m17:17:25.852618 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:17:28.460381 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10811d540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109035960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109035540>]}
+
+
+============================== 17:17:28.466271 | aeb5233c-6c7c-456e-97e6-e2015d0685e0 ==============================
+[0m17:17:28.466271 [info ] [MainThread]: Running with dbt=1.10.13
+[0m17:17:28.467123 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'version_check': 'True', 'printer_width': '80', 'cache_selected_only': 'False', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'fail_fast': 'False', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'debug': 'False', 'static_parser': 'True', 'warn_error': 'None', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'target_path': 'None', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'write_json': 'True', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt ', 'log_format': 'default'}
+[0m17:17:28.641387 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'aeb5233c-6c7c-456e-97e6-e2015d0685e0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106563c10>]}
+[0m17:17:28.666951 [debug] [MainThread]: Set downloads directory='/var/folders/nh/kprmp5xn57l72mppyplsnj100000gq/T/dbt-downloads-2_60mb_5'
+[0m17:17:28.667732 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:17:40.396394 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1126f5540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135d9240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135d98d0>]}
+
+
+============================== 17:17:40.402849 | 4a865011-b3c3-48b7-aad3-a673d8b95883 ==============================
+[0m17:17:40.402849 [info ] [MainThread]: Running with dbt=1.10.13
+[0m17:17:40.403737 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'log_format': 'default', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'version_check': 'True', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'quiet': 'False', 'no_print': 'None', 'debug': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'empty': 'None', 'printer_width': '80', 'target_path': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'use_colors': 'True'}
+[0m17:17:40.429376 [info ] [MainThread]: dbt version: 1.10.13
+[0m17:17:40.430039 [info ] [MainThread]: python version: 3.10.11
+[0m17:17:40.430580 [info ] [MainThread]: python path: /Users/mac/Documents/dbt_env/bin/python3.10
+[0m17:17:40.431023 [info ] [MainThread]: os info: macOS-15.7.1-x86_64-i386-64bit
+[0m17:17:40.970807 [info ] [MainThread]: Using profiles dir at /Users/mac/Documents/dbt_env/dbt_bootcamp
+[0m17:17:40.971498 [info ] [MainThread]: Using profiles.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/profiles.yml
+[0m17:17:40.972154 [info ] [MainThread]: Using dbt_project.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/dbt_project.yml
+[0m17:17:40.973625 [info ] [MainThread]: adapter type: snowflake
+[0m17:17:40.974262 [info ] [MainThread]: adapter version: 1.10.2
+[0m17:17:41.132944 [info ] [MainThread]: Configuration:
+[0m17:17:41.133689 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m17:17:41.134220 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m17:17:41.134712 [info ] [MainThread]: Required dependencies:
+[0m17:17:41.135295 [debug] [MainThread]: Executing "git --help"
+[0m17:17:41.147549 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c name=value]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   reset      Reset current HEAD to the specified state\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   branch     List, create, or delete branches\n   checkout   Switch branches or restore working tree files\n   commit     Record changes to the repository\n   diff       Show changes between commits, commit and working tree, etc\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\n""
+[0m17:17:41.148908 [debug] [MainThread]: STDERR: "b''"
+[0m17:17:41.149493 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m17:17:41.150191 [info ] [MainThread]: Connection:
+[0m17:17:41.150906 [info ] [MainThread]:   account: JIYNSUV-VO86867
+[0m17:17:41.151438 [info ] [MainThread]:   user: Ayoade
+[0m17:17:41.151868 [info ] [MainThread]:   database: WAREHOUSE_STG
+[0m17:17:41.153128 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m17:17:41.154241 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m17:17:41.155340 [info ] [MainThread]:   schema: DBT_DEV
+[0m17:17:41.156907 [info ] [MainThread]:   authenticator: None
+[0m17:17:41.157808 [info ] [MainThread]:   oauth_client_id: None
+[0m17:17:41.158349 [info ] [MainThread]:   query_tag: None
+[0m17:17:41.158804 [info ] [MainThread]:   client_session_keep_alive: False
+[0m17:17:41.159281 [info ] [MainThread]:   host: None
+[0m17:17:41.159708 [info ] [MainThread]:   port: None
+[0m17:17:41.160183 [info ] [MainThread]:   proxy_host: None
+[0m17:17:41.160691 [info ] [MainThread]:   proxy_port: None
+[0m17:17:41.161088 [info ] [MainThread]:   protocol: None
+[0m17:17:41.161811 [info ] [MainThread]:   connect_retries: 1
+[0m17:17:41.162963 [info ] [MainThread]:   connect_timeout: None
+[0m17:17:41.163706 [info ] [MainThread]:   retry_on_database_errors: False
+[0m17:17:41.164216 [info ] [MainThread]:   retry_all: False
+[0m17:17:41.164712 [info ] [MainThread]:   insecure_mode: False
+[0m17:17:41.165471 [info ] [MainThread]:   reuse_connections: True
+[0m17:17:41.167036 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m17:17:41.168421 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m17:17:41.365665 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m17:17:41.442499 [debug] [MainThread]: Using snowflake connection "debug"
+[0m17:17:41.443039 [debug] [MainThread]: On debug: select 1 as id
+[0m17:17:41.443445 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:18:25.880091 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466c520>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:18:25.883552 [debug] [MainThread]: Retrying external call. Attempt: 0 Max attempts: 5
+[0m17:18:26.890224 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:18:28.689713 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1092805b0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:18:28.691739 [debug] [MainThread]: Retrying external call. Attempt: 0 Max attempts: 5
+[0m17:18:29.697385 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:19:26.900761 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466c9d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:19:26.903202 [debug] [MainThread]: Retrying external call. Attempt: 1 Max attempts: 5
+[0m17:19:27.908743 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:19:29.712771 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109280a60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:19:29.714285 [debug] [MainThread]: Retrying external call. Attempt: 1 Max attempts: 5
+[0m17:19:30.716608 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:19:59.332598 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466d2d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:19:59.335468 [debug] [MainThread]: Retrying external call. Attempt: 2 Max attempts: 5
+[0m17:19:59.344944 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m17:19:59.346890 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m17:19:59.348262 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m17:19:59.349596 [info ] [MainThread]: [31m1 check failed:[0m
+[0m17:19:59.350735 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001: Could not connect to Snowflake backend after 1 attempt(s).Aborting
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m17:19:59.395220 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109281360>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:19:59.396883 [debug] [MainThread]: Retrying external call. Attempt: 2 Max attempts: 5
+[0m17:19:59.424855 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 139.12625, "process_in_blocks": "0", "process_kernel_time": 0.477304, "process_mem_max_rss": "134979584", "process_out_blocks": "0", "process_user_time": 2.3519}
+[0m17:19:59.426563 [debug] [MainThread]: Command `dbt debug` failed at 17:19:59.426154 after 139.13 seconds
+[0m17:19:59.428104 [debug] [MainThread]: Connection 'debug' was left open.
+[0m17:19:59.429604 [debug] [MainThread]: On debug: No close available on handle
+[0m17:19:59.433075 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1126f5540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1142caa70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1142cb820>]}
+[0m17:19:59.437369 [debug] [MainThread]: Flushing usage events
+[0m17:19:59.447067 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:20:00.337175 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:20:00.343740 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466dbd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:20:00.345050 [debug] [MainThread]: Retrying external call. Attempt: 3 Max attempts: 5
+[0m17:20:00.411059 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:20:00.425187 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109281c60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:20:00.426236 [debug] [MainThread]: Retrying external call. Attempt: 3 Max attempts: 5
+[0m17:20:01.346460 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:20:01.350363 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466e4d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:20:01.351020 [debug] [MainThread]: Retrying external call. Attempt: 4 Max attempts: 5
+[0m17:20:01.429535 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:20:01.433919 [debug] [MainThread]: External call exception: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282560>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:20:01.434802 [debug] [MainThread]: Retrying external call. Attempt: 4 Max attempts: 5
+[0m17:20:02.356651 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:20:02.362893 [error] [MainThread]: Encountered an error:
+External connection exception occurred: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466edd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:20:02.384093 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x11466c520>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466c520>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466c520>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x11466c9d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466c9d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466c9d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x11466d2d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466d2d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466d2d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x11466dbd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466dbd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466dbd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x11466e4d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466e4d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466e4d0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x11466edd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466edd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466edd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 254, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 303, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/main.py", line 461, in deps
+    results = task.run()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/task/deps.py", line 247, in run
+    lock_defined_deps = resolve_lock_packages(packages_lock_config)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 147, in resolve_lock_packages
+    resolved = final.resolved()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 95, in resolved
+    return [p.resolved() for p in self.packages.values()]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 95, in <listcomp>
+    return [p.resolved() for p in self.packages.values()]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/registry.py", line 98, in resolved
+    self._check_in_index()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/registry.py", line 75, in _check_in_index
+    index = registry.index_cached()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/utils/utils.py", line 127, in __call__
+    value = self.func(*args)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 189, in index
+    return connection_exception_retry(get_index_fn, 5)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  [Previous line repeated 2 more times]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 38, in connection_exception_retry
+    raise ConnectionError("External connection exception occurred: " + str(exc))
+dbt_common.exceptions.connection.ConnectionError: External connection exception occurred: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x11466edd0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+[0m17:20:02.394351 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 156.88297, "process_in_blocks": "0", "process_kernel_time": 0.281981, "process_mem_max_rss": "99651584", "process_out_blocks": "0", "process_user_time": 2.10465}
+[0m17:20:02.395742 [debug] [MainThread]: Command `cli deps` failed at 17:20:02.395384 after 156.88 seconds
+[0m17:20:02.397428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135054b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11466f1f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11466f2e0>]}
+[0m17:20:02.400110 [debug] [MainThread]: Flushing usage events
+[0m17:20:02.404220 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:20:02.439777 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m17:20:02.445233 [error] [MainThread]: Encountered an error:
+External connection exception occurred: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282e60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[0m17:20:02.458548 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x1092805b0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1092805b0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1092805b0>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x109280a60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109280a60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109280a60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x109281360>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109281360>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109281360>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x109281c60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109281c60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109281c60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x109282560>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282560>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282560>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x109282e60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282e60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282e60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 254, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 303, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/main.py", line 461, in deps
+    results = task.run()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/task/deps.py", line 247, in run
+    lock_defined_deps = resolve_lock_packages(packages_lock_config)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 147, in resolve_lock_packages
+    resolved = final.resolved()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 95, in resolved
+    return [p.resolved() for p in self.packages.values()]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 95, in <listcomp>
+    return [p.resolved() for p in self.packages.values()]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/registry.py", line 98, in resolved
+    self._check_in_index()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/registry.py", line 75, in _check_in_index
+    index = registry.index_cached()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/utils/utils.py", line 127, in __call__
+    value = self.func(*args)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 189, in index
+    return connection_exception_retry(get_index_fn, 5)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 36, in connection_exception_retry
+    return connection_exception_retry(fn, max_attempts, attempt + 1)
+  [Previous line repeated 2 more times]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 38, in connection_exception_retry
+    raise ConnectionError("External connection exception occurred: " + str(exc))
+dbt_common.exceptions.connection.ConnectionError: External connection exception occurred: HTTPSConnectionPool(host='hub.getdbt.com', port=443): Max retries exceeded with url: /api/v1/index.json (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x109282e60>: Failed to resolve 'hub.getdbt.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+[0m17:20:02.467961 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 154.12483, "process_in_blocks": "0", "process_kernel_time": 0.240659, "process_mem_max_rss": "99520512", "process_out_blocks": "0", "process_user_time": 1.819955}
+[0m17:20:02.470228 [debug] [MainThread]: Command `cli deps` failed at 17:20:02.469759 after 154.13 seconds
+[0m17:20:02.472799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10811d540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109283280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109283370>]}
+[0m17:20:02.475100 [debug] [MainThread]: Flushing usage events
+[0m17:20:02.480807 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:22:36.855698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e41d4b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f3011b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f301840>]}
+
+
+============================== 17:22:36.863320 | b9399611-7bfb-4eb5-a597-c98b24cf67f4 ==============================
+[0m17:22:36.863320 [info ] [MainThread]: Running with dbt=1.10.13
+[0m17:22:36.864256 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'printer_width': '80', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'warn_error': 'None', 'indirect_selection': 'eager', 'log_format': 'default', 'empty': 'None', 'introspect': 'True', 'debug': 'False', 'target_path': 'None', 'no_print': 'None', 'log_cache_events': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'write_json': 'True', 'static_parser': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False'}
+[0m17:22:36.894902 [info ] [MainThread]: dbt version: 1.10.13
+[0m17:22:36.895542 [info ] [MainThread]: python version: 3.10.11
+[0m17:22:36.896026 [info ] [MainThread]: python path: /Users/mac/Documents/dbt_env/bin/python3.10
+[0m17:22:36.896462 [info ] [MainThread]: os info: macOS-15.7.1-x86_64-i386-64bit
+[0m17:22:37.492377 [info ] [MainThread]: Using profiles dir at /Users/mac/Documents/dbt_env/dbt_bootcamp
+[0m17:22:37.493100 [info ] [MainThread]: Using profiles.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/profiles.yml
+[0m17:22:37.493620 [info ] [MainThread]: Using dbt_project.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/dbt_project.yml
+[0m17:22:37.495115 [info ] [MainThread]: adapter type: snowflake
+[0m17:22:37.495873 [info ] [MainThread]: adapter version: 1.10.2
+[0m17:22:37.661387 [info ] [MainThread]: Configuration:
+[0m17:22:37.662211 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m17:22:37.662761 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m17:22:37.663213 [info ] [MainThread]: Required dependencies:
+[0m17:22:37.664179 [debug] [MainThread]: Executing "git --help"
+[0m17:22:37.677540 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c name=value]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   reset      Reset current HEAD to the specified state\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   branch     List, create, or delete branches\n   checkout   Switch branches or restore working tree files\n   commit     Record changes to the repository\n   diff       Show changes between commits, commit and working tree, etc\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\n""
+[0m17:22:37.678673 [debug] [MainThread]: STDERR: "b''"
+[0m17:22:37.679161 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m17:22:37.680120 [info ] [MainThread]: Connection:
+[0m17:22:37.680795 [info ] [MainThread]:   account: JIYNSUV-VO86867
+[0m17:22:37.681436 [info ] [MainThread]:   user: Ayoade
+[0m17:22:37.682158 [info ] [MainThread]:   database: WAREHOUSE_STG
+[0m17:22:37.683163 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m17:22:37.683809 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m17:22:37.684967 [info ] [MainThread]:   schema: DBT_DEV
+[0m17:22:37.686215 [info ] [MainThread]:   authenticator: None
+[0m17:22:37.687450 [info ] [MainThread]:   oauth_client_id: None
+[0m17:22:37.688483 [info ] [MainThread]:   query_tag: None
+[0m17:22:37.689157 [info ] [MainThread]:   client_session_keep_alive: False
+[0m17:22:37.690045 [info ] [MainThread]:   host: None
+[0m17:22:37.690845 [info ] [MainThread]:   port: None
+[0m17:22:37.691746 [info ] [MainThread]:   proxy_host: None
+[0m17:22:37.692485 [info ] [MainThread]:   proxy_port: None
+[0m17:22:37.693269 [info ] [MainThread]:   protocol: None
+[0m17:22:37.693842 [info ] [MainThread]:   connect_retries: 1
+[0m17:22:37.694334 [info ] [MainThread]:   connect_timeout: None
+[0m17:22:37.694790 [info ] [MainThread]:   retry_on_database_errors: False
+[0m17:22:37.695310 [info ] [MainThread]:   retry_all: False
+[0m17:22:37.695919 [info ] [MainThread]:   insecure_mode: False
+[0m17:22:37.696629 [info ] [MainThread]:   reuse_connections: True
+[0m17:22:37.697440 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m17:22:37.698931 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m17:22:37.869018 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m17:22:37.927319 [debug] [MainThread]: Using snowflake connection "debug"
+[0m17:22:37.927856 [debug] [MainThread]: On debug: select 1 as id
+[0m17:22:37.928290 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:23:39.580268 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m17:23:39.582171 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m17:23:39.583811 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m17:23:39.585152 [info ] [MainThread]: [31m1 check failed:[0m
+[0m17:23:39.585985 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001: Could not connect to Snowflake backend after 2 attempt(s).Aborting
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m17:23:39.593333 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 62.878937, "process_in_blocks": "0", "process_kernel_time": 0.699583, "process_mem_max_rss": "134983680", "process_out_blocks": "0", "process_user_time": 2.920311}
+[0m17:23:39.594455 [debug] [MainThread]: Command `dbt debug` failed at 17:23:39.594245 after 62.88 seconds
+[0m17:23:39.595216 [debug] [MainThread]: Connection 'debug' was left open.
+[0m17:23:39.595880 [debug] [MainThread]: On debug: No close available on handle
+[0m17:23:39.596518 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e41d4b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ffbd180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ff547f0>]}
+[0m17:23:39.597417 [debug] [MainThread]: Flushing usage events
+[0m17:24:09.614089 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:00:53.335072 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bbd93f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10caf10c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10caf1750>]}
+
+
+============================== 18:00:53.342560 | 47a643e4-727a-4f4e-80ae-d1e6d50a9678 ==============================
+[0m18:00:53.342560 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:00:53.343596 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'partial_parse': 'True', 'no_print': 'None', 'log_format': 'default', 'printer_width': '80', 'introspect': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'empty': 'None', 'write_json': 'True', 'fail_fast': 'False', 'debug': 'False', 'version_check': 'True', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'log_cache_events': 'False', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'quiet': 'False'}
+[0m18:00:53.375236 [info ] [MainThread]: dbt version: 1.10.13
+[0m18:00:53.375861 [info ] [MainThread]: python version: 3.10.11
+[0m18:00:53.376497 [info ] [MainThread]: python path: /Users/mac/Documents/dbt_env/bin/python3.10
+[0m18:00:53.377153 [info ] [MainThread]: os info: macOS-15.7.1-x86_64-i386-64bit
+[0m18:00:54.071256 [info ] [MainThread]: Using profiles dir at /Users/mac/Documents/dbt_env/dbt_bootcamp
+[0m18:00:54.071976 [info ] [MainThread]: Using profiles.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/profiles.yml
+[0m18:00:54.072549 [info ] [MainThread]: Using dbt_project.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/dbt_project.yml
+[0m18:00:54.073905 [info ] [MainThread]: adapter type: snowflake
+[0m18:00:54.076495 [info ] [MainThread]: adapter version: 1.10.2
+[0m18:00:54.278945 [info ] [MainThread]: Configuration:
+[0m18:00:54.279655 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:00:54.280195 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m18:00:54.280738 [info ] [MainThread]: Required dependencies:
+[0m18:00:54.281392 [debug] [MainThread]: Executing "git --help"
+[0m18:00:54.298555 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c name=value]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   reset      Reset current HEAD to the specified state\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   branch     List, create, or delete branches\n   checkout   Switch branches or restore working tree files\n   commit     Record changes to the repository\n   diff       Show changes between commits, commit and working tree, etc\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\n""
+[0m18:00:54.299792 [debug] [MainThread]: STDERR: "b''"
+[0m18:00:54.300296 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:00:54.300987 [info ] [MainThread]: Connection:
+[0m18:00:54.301733 [info ] [MainThread]:   account: JIYNSUV-VO86867
+[0m18:00:54.302762 [info ] [MainThread]:   user: Ayoade
+[0m18:00:54.303342 [info ] [MainThread]:   database: WAREHOUSE_STG
+[0m18:00:54.304075 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m18:00:54.304632 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m18:00:54.305145 [info ] [MainThread]:   schema: DBT_DEV
+[0m18:00:54.305960 [info ] [MainThread]:   authenticator: None
+[0m18:00:54.307072 [info ] [MainThread]:   oauth_client_id: None
+[0m18:00:54.308111 [info ] [MainThread]:   query_tag: None
+[0m18:00:54.308973 [info ] [MainThread]:   client_session_keep_alive: False
+[0m18:00:54.309887 [info ] [MainThread]:   host: None
+[0m18:00:54.310510 [info ] [MainThread]:   port: None
+[0m18:00:54.311027 [info ] [MainThread]:   proxy_host: None
+[0m18:00:54.311483 [info ] [MainThread]:   proxy_port: None
+[0m18:00:54.312172 [info ] [MainThread]:   protocol: None
+[0m18:00:54.312678 [info ] [MainThread]:   connect_retries: 1
+[0m18:00:54.314026 [info ] [MainThread]:   connect_timeout: None
+[0m18:00:54.314990 [info ] [MainThread]:   retry_on_database_errors: False
+[0m18:00:54.315608 [info ] [MainThread]:   retry_all: False
+[0m18:00:54.316203 [info ] [MainThread]:   insecure_mode: False
+[0m18:00:54.318144 [info ] [MainThread]:   reuse_connections: True
+[0m18:00:54.319871 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m18:00:54.321466 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m18:00:54.507191 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m18:00:54.564328 [debug] [MainThread]: Using snowflake connection "debug"
+[0m18:00:54.564958 [debug] [MainThread]: On debug: select 1 as id
+[0m18:00:54.565457 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:01:56.356113 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m18:01:56.357954 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m18:01:56.359466 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:01:56.360642 [info ] [MainThread]: [31m1 check failed:[0m
+[0m18:01:56.362147 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001: Could not connect to Snowflake backend after 2 attempt(s).Aborting
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:01:56.369697 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 63.156208, "process_in_blocks": "0", "process_kernel_time": 0.65801, "process_mem_max_rss": "135573504", "process_out_blocks": "0", "process_user_time": 2.707938}
+[0m18:01:56.371547 [debug] [MainThread]: Command `dbt debug` failed at 18:01:56.370845 after 63.16 seconds
+[0m18:01:56.372785 [debug] [MainThread]: Connection 'debug' was left open.
+[0m18:01:56.373588 [debug] [MainThread]: On debug: No close available on handle
+[0m18:01:56.374308 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bbd93f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d816320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d8178e0>]}
+[0m18:01:56.375058 [debug] [MainThread]: Flushing usage events
+[0m18:02:26.656992 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:37:59.339660 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c85d480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d77d1b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d77d840>]}
+
+
+============================== 18:37:59.346559 | da00584c-9662-4605-ace9-11414e585a51 ==============================
+[0m18:37:59.346559 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:37:59.347526 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'write_json': 'True', 'target_path': 'None', 'warn_error': 'None', 'empty': 'None', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'debug': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'invocation_command': 'dbt debug', 'printer_width': '80', 'partial_parse': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'quiet': 'False', 'version_check': 'True', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'no_print': 'None'}
+[0m18:37:59.378856 [info ] [MainThread]: dbt version: 1.10.13
+[0m18:37:59.379572 [info ] [MainThread]: python version: 3.10.11
+[0m18:37:59.380329 [info ] [MainThread]: python path: /Users/mac/Documents/dbt_env/bin/python3.10
+[0m18:37:59.380883 [info ] [MainThread]: os info: macOS-15.7.1-x86_64-i386-64bit
+[0m18:38:00.007528 [info ] [MainThread]: Using profiles dir at /Users/mac/Documents/dbt_env/dbt_bootcamp
+[0m18:38:00.008344 [info ] [MainThread]: Using profiles.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/profiles.yml
+[0m18:38:00.008968 [info ] [MainThread]: Using dbt_project.yml file at /Users/mac/Documents/dbt_env/dbt_bootcamp/dbt_project.yml
+[0m18:38:00.010894 [info ] [MainThread]: adapter type: snowflake
+[0m18:38:00.011867 [info ] [MainThread]: adapter version: 1.10.2
+[0m18:38:00.182313 [info ] [MainThread]: Configuration:
+[0m18:38:00.183029 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:38:00.183721 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m18:38:00.184529 [info ] [MainThread]: Required dependencies:
+[0m18:38:00.185613 [debug] [MainThread]: Executing "git --help"
+[0m18:38:00.209857 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c name=value]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   reset      Reset current HEAD to the specified state\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   branch     List, create, or delete branches\n   checkout   Switch branches or restore working tree files\n   commit     Record changes to the repository\n   diff       Show changes between commits, commit and working tree, etc\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\n""
+[0m18:38:00.211011 [debug] [MainThread]: STDERR: "b''"
+[0m18:38:00.211510 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:38:00.212022 [info ] [MainThread]: Connection:
+[0m18:38:00.212880 [info ] [MainThread]:   account: JIYNSUV-VO86867
+[0m18:38:00.213475 [info ] [MainThread]:   user: Ayoade
+[0m18:38:00.213973 [info ] [MainThread]:   database: WAREHOUSE_STG
+[0m18:38:00.214550 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m18:38:00.215160 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m18:38:00.215903 [info ] [MainThread]:   schema: DBT_DEV
+[0m18:38:00.216871 [info ] [MainThread]:   authenticator: None
+[0m18:38:00.218264 [info ] [MainThread]:   oauth_client_id: None
+[0m18:38:00.219161 [info ] [MainThread]:   query_tag: None
+[0m18:38:00.219788 [info ] [MainThread]:   client_session_keep_alive: False
+[0m18:38:00.220624 [info ] [MainThread]:   host: None
+[0m18:38:00.221127 [info ] [MainThread]:   port: None
+[0m18:38:00.221561 [info ] [MainThread]:   proxy_host: None
+[0m18:38:00.221983 [info ] [MainThread]:   proxy_port: None
+[0m18:38:00.222705 [info ] [MainThread]:   protocol: None
+[0m18:38:00.223439 [info ] [MainThread]:   connect_retries: 1
+[0m18:38:00.224065 [info ] [MainThread]:   connect_timeout: None
+[0m18:38:00.224897 [info ] [MainThread]:   retry_on_database_errors: False
+[0m18:38:00.225775 [info ] [MainThread]:   retry_all: False
+[0m18:38:00.226378 [info ] [MainThread]:   insecure_mode: False
+[0m18:38:00.226835 [info ] [MainThread]:   reuse_connections: True
+[0m18:38:00.227273 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m18:38:00.229149 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m18:38:00.410324 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m18:38:00.486333 [debug] [MainThread]: Using snowflake connection "debug"
+[0m18:38:00.486947 [debug] [MainThread]: On debug: select 1 as id
+[0m18:38:00.487534 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:38:12.026856 [debug] [MainThread]: SQL status: SUCCESS 1 in 11.539 seconds
+[0m18:38:12.029685 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m18:38:12.030559 [info ] [MainThread]: [32mAll checks passed![0m
+[0m18:38:12.035572 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 12.824839, "process_in_blocks": "0", "process_kernel_time": 0.731948, "process_mem_max_rss": "144871424", "process_out_blocks": "0", "process_user_time": 3.107889}
+[0m18:38:12.037509 [debug] [MainThread]: Command `dbt debug` succeeded at 18:38:12.037113 after 12.83 seconds
+[0m18:38:12.038620 [debug] [MainThread]: Connection 'debug' was left open.
+[0m18:38:12.039413 [debug] [MainThread]: On debug: Close
+[0m18:38:12.654422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c85d480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eaa11e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dbcea10>]}
+[0m18:38:12.655152 [debug] [MainThread]: Flushing usage events
+[0m18:38:15.597648 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:41:43.429852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb59510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ca3d240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ca3d8d0>]}
+
+
+============================== 18:41:43.438881 | 7a65fcef-07cd-4777-ac4f-9bb763ea1552 ==============================
+[0m18:41:43.438881 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:41:43.439995 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'indirect_selection': 'eager', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'introspect': 'True', 'write_json': 'True', 'use_colors': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'invocation_command': 'dbt deps', 'cache_selected_only': 'False', 'version_check': 'True', 'target_path': 'None', 'quiet': 'False', 'fail_fast': 'False', 'printer_width': '80', 'log_cache_events': 'False'}
+[0m18:41:43.691918 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7a65fcef-07cd-4777-ac4f-9bb763ea1552', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cbc1a20>]}
+[0m18:41:43.733787 [debug] [MainThread]: Set downloads directory='/var/folders/nh/kprmp5xn57l72mppyplsnj100000gq/T/dbt-downloads-z5p45qf2'
+[0m18:41:43.734417 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m18:41:45.969572 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m18:41:45.970799 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/metaplane/dbt_expectations.json
+[0m18:41:46.260548 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/metaplane/dbt_expectations.json 200
+[0m18:41:46.270556 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m18:41:46.592616 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m18:41:46.599596 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m18:41:46.873811 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m18:41:46.878893 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m18:41:47.150008 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m18:41:47.156654 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/godatadriven/dbt_date.json
+[0m18:41:47.441760 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/godatadriven/dbt_date.json 200
+[0m18:41:47.451329 [info ] [MainThread]: Installing metaplane/dbt_expectations
+[0m18:41:54.923930 [info ] [MainThread]: Installed from version 0.10.9
+[0m18:41:54.925426 [info ] [MainThread]: Up to date!
+[0m18:41:54.926940 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7a65fcef-07cd-4777-ac4f-9bb763ea1552', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc85a20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc855a0>]}
+[0m18:41:54.928091 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m18:41:56.149576 [info ] [MainThread]: Installed from version 1.3.0
+[0m18:41:56.150776 [info ] [MainThread]: Updated version available: 1.3.1
+[0m18:41:56.151834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7a65fcef-07cd-4777-ac4f-9bb763ea1552', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc87e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc85600>]}
+[0m18:41:56.153100 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m18:41:57.092348 [info ] [MainThread]: Installed from version 0.13.1
+[0m18:41:57.093191 [info ] [MainThread]: Up to date!
+[0m18:41:57.094082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7a65fcef-07cd-4777-ac4f-9bb763ea1552', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc87dc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc85720>]}
+[0m18:41:57.095058 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m18:41:58.680365 [info ] [MainThread]: Installed from version 0.11.1
+[0m18:41:58.681209 [info ] [MainThread]: Up to date!
+[0m18:41:58.681956 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7a65fcef-07cd-4777-ac4f-9bb763ea1552', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc85390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc852a0>]}
+[0m18:41:58.682592 [info ] [MainThread]: Installing godatadriven/dbt_date
+[0m18:41:59.782179 [info ] [MainThread]: Installed from version 0.15.0
+[0m18:41:59.783416 [info ] [MainThread]: Updated version available: 0.16.1
+[0m18:41:59.784553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7a65fcef-07cd-4777-ac4f-9bb763ea1552', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc85270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc85960>]}
+[0m18:41:59.785648 [info ] [MainThread]: 
+[0m18:41:59.786928 [info ] [MainThread]: Updates available for packages: ['dbt-labs/dbt_utils', 'godatadriven/dbt_date']                 
+Update your versions in packages.yml, then run dbt deps
+[0m18:41:59.798356 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 16.497578, "process_in_blocks": "0", "process_kernel_time": 0.88563, "process_mem_max_rss": "108806144", "process_out_blocks": "0", "process_user_time": 2.690335}
+[0m18:41:59.799744 [debug] [MainThread]: Command `dbt deps` succeeded at 18:41:59.799441 after 16.50 seconds
+[0m18:41:59.800630 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb59510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc55a20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc86e60>]}
+[0m18:41:59.803345 [debug] [MainThread]: Flushing usage events
+[0m18:42:01.921650 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:56:34.791171 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110f31480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111e511b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111e51840>]}
+
+
+============================== 18:56:34.798656 | 20c2ce3a-d86b-4db3-beb2-71be326c3b94 ==============================
+[0m18:56:34.798656 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:56:34.799551 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'no_print': 'None', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'empty': 'None', 'version_check': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'static_parser': 'True', 'partial_parse': 'True', 'write_json': 'True', 'debug': 'False', 'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'fail_fast': 'False', 'invocation_command': 'dbt deps', 'printer_width': '80', 'use_colors': 'True', 'quiet': 'False'}
+[0m18:56:35.008231 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '20c2ce3a-d86b-4db3-beb2-71be326c3b94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f383e50>]}
+[0m18:56:35.164647 [debug] [MainThread]: Set downloads directory='/var/folders/nh/kprmp5xn57l72mppyplsnj100000gq/T/dbt-downloads-zg56228_'
+[0m18:56:35.165312 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m18:57:05.185113 [error] [MainThread]: Encountered an error:
+
+[0m18:57:05.209272 [error] [MainThread]: Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/urllib/request.py", line 2599, in _proxy_bypass_macosx_sysconf
+    hostIP = socket.gethostbyname(hostonly)
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 254, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/requires.py", line 303, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/cli/main.py", line 461, in deps
+    results = task.run()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/task/deps.py", line 247, in run
+    lock_defined_deps = resolve_lock_packages(packages_lock_config)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 147, in resolve_lock_packages
+    resolved = final.resolved()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 95, in resolved
+    return [p.resolved() for p in self.packages.values()]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/resolver.py", line 95, in <listcomp>
+    return [p.resolved() for p in self.packages.values()]
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/registry.py", line 98, in resolved
+    self._check_in_index()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/deps/registry.py", line 75, in _check_in_index
+    index = registry.index_cached()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/utils/utils.py", line 127, in __call__
+    value = self.func(*args)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 189, in index
+    return connection_exception_retry(get_index_fn, 5)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt_common/utils/connection.py", line 22, in connection_exception_retry
+    return fn()
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/dbt/clients/registry.py", line 168, in _get_index
+    resp = requests.get(url, timeout=30)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 579, in request
+    settings = self.merge_environment_settings(
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/sessions.py", line 760, in merge_environment_settings
+    env_proxies = get_environ_proxies(url, no_proxy=no_proxy)
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/utils.py", line 822, in get_environ_proxies
+    if should_bypass_proxies(url, no_proxy=no_proxy):
+  File "/Users/mac/Documents/dbt_env/lib/python3.10/site-packages/requests/utils.py", line 806, in should_bypass_proxies
+    bypass = proxy_bypass(parsed.hostname)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/urllib/request.py", line 2654, in proxy_bypass
+    return proxy_bypass_macosx_sysconf(host)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/urllib/request.py", line 2631, in proxy_bypass_macosx_sysconf
+    return _proxy_bypass_macosx_sysconf(host, proxy_settings)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/urllib/request.py", line 2599, in _proxy_bypass_macosx_sysconf
+    hostIP = socket.gethostbyname(hostonly)
+KeyboardInterrupt
+
+[0m18:57:05.215194 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 30.533188, "process_in_blocks": "0", "process_kernel_time": 0.444526, "process_mem_max_rss": "100704256", "process_out_blocks": "0", "process_user_time": 1.892525}
+[0m18:57:05.216578 [debug] [MainThread]: Command `dbt deps` failed at 18:57:05.216171 after 30.53 seconds
+[0m18:57:05.217601 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110f31480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11204eda0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11204fc40>]}
+[0m18:57:05.218366 [debug] [MainThread]: Flushing usage events
+[0m18:58:05.227342 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:00:02.886368 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112801510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113721240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1137218d0>]}
+
+
+============================== 19:00:02.894193 | 4649f9a3-d6f0-4b68-b2f2-a50632622004 ==============================
+[0m19:00:02.894193 [info ] [MainThread]: Running with dbt=1.10.13
+[0m19:00:02.895210 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/Users/mac/Documents/dbt_env/dbt_bootcamp', 'log_format': 'default', 'fail_fast': 'False', 'write_json': 'True', 'static_parser': 'True', 'quiet': 'False', 'empty': 'None', 'version_check': 'True', 'use_colors': 'True', 'target_path': 'None', 'use_experimental_parser': 'False', 'log_path': '/Users/mac/Documents/dbt_env/dbt_bootcamp/logs', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'printer_width': '80', 'introspect': 'True', 'invocation_command': 'dbt clean', 'partial_parse': 'True', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'debug': 'False'}
+[0m19:00:03.110050 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4649f9a3-d6f0-4b68-b2f2-a50632622004', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1138ada20>]}
+[0m19:00:03.139901 [debug] [MainThread]: Resource report: {"command_name": "clean", "command_success": true, "command_wall_clock_time": 0.36269844, "process_in_blocks": "0", "process_kernel_time": 0.352108, "process_mem_max_rss": "98504704", "process_out_blocks": "0", "process_user_time": 1.892358}
+[0m19:00:03.140641 [debug] [MainThread]: Command `dbt clean` succeeded at 19:00:03.140510 after 0.36 seconds
+[0m19:00:03.141128 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112801510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1138ae920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1138ae7d0>]}
+[0m19:00:03.141610 [debug] [MainThread]: Flushing usage events
+[0m19:01:03.167107 [debug] [MainThread]: An error was encountered while trying to flush usage events
